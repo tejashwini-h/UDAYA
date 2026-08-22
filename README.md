@@ -82,8 +82,5 @@ python manage.py test
 ## Contributing
 - Open an issue or PR. Follow Django app patterns and add tests for new behavior.
 
-## License
-- Add your preferred license information here.
-
 ---
-If you want, I can: add a short CONTRIBUTING.md, add example `.env`, or tailor the README with deployment steps (Docker/Gunicorn + Nginx).
+For deployment guidance, add Docker/Gunicorn and Nginx configuration as needed.
